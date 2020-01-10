@@ -2,6 +2,7 @@
 * [The main branches](#the-main-branches)
 * [The supporting branches](#the-supporting-branches)
 * [Versioning releases](#versioning-releases)
+* [Why did I build Nextflow?](#why-did-i-build-nextflow)
 
 nextflow works similar to other known git workflows like GitFlow or OneFlow. It is based on the following principles:
 
