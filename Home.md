@@ -1,4 +1,4 @@
-# The Nextflow Model explained
+# The Nextflow Model
 * [The main branches](#the-main-branches)
 * [The supporting branches](#the-supporting-branches)
 * [Versioning releases](#versioning-releases)
