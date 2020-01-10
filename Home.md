@@ -22,7 +22,7 @@ nextflow works similar to other known git workflows like GitFlow or OneFlow. It 
 - Each of these branches have a specific purpose and differ only in their way they are being merged and the time when they are created.
 - Unlike the main branches, these branches always have **a limited lifetime**, since they will be removed eventually.
 - They all branch off and merge back from `develop`.
-- You can change the prefixes inside your [configuration](#default-configuration)
+- You can change the prefixes inside your [configuration](https://github.com/LeaveAirykson/git-nextflow#default-configuration)
 
 |Prefixes|`feature/*`|`release/*`|`hotfix/*`|
 |---|---|---|---|
