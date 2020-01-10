@@ -11,7 +11,7 @@ nextflow works similar to other known git workflows like GitFlow or OneFlow. It 
 
 ## The main branches
 - The main branches have an **infinite lifetime**.
-- Per default the names are `master` and `develop`. You can change that inside your [configuration](#default-configuration).
+- Per default the names are `master` and `develop`. You can change that inside your [configuration](https://github.com/LeaveAirykson/git-nextflow#default-configuration).
 
 | `main` | `next` |
 |---|---|
